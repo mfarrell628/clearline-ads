@@ -1,0 +1,1 @@
+$(Get-Content -Raw -Path '/Users/bad/Desktop/nf/New folder/ads/POSTING-KIT.md')
